@@ -1,0 +1,278 @@
+/* =========================================
+   STYLE GLOBAL DU COMPOSANT
+   Description : Définit l'apparence générale du conteneur et du texte
+   ========================================= */
+
+/* Conteneur principal du calculateur ('protein-calculator') */
+.protein-calculator {
+    /* Ajoute de l'espace intérieur (padding) de 2 rem (environ 32px) */
+    padding: 2rem;
+    
+    /* Bordure grise légère autour du bloc */
+    border: 1px solid #ddd;
+    
+    /* Arrondit les coins de 8px pour un effet plus doux */
+    border-radius: 8px;
+    
+    /* Couleur de fond très claire (presque blanc) */
+    background-color: #f9f9f9;
+    
+    /* Limite la largeur maximale à 800px pour éviter que le bloc soit trop étiré */
+    max-width: 800px;
+    
+    /* Centre le bloc horizontalement (margin: auto) et ajoute 2rem verticalement */
+    margin: 2rem auto;
+    
+    /* Définit la police de caractères (Arial ou sans-serif par défaut) */
+    font-family: Arial, sans-serif;
+    
+    /* Couleur du texte principal : Gris foncé (#333) */
+    color: #333;
+}
+
+/* Titre principal (h2) à l'intérieur du calculateur */
+.protein-calculator h2 {
+    /* Centre le texte du titre */
+    text-align: center;
+    
+    /* Couleur du titre : Gris foncé (#333) */
+    color: #333;
+    
+    /* Ajoute une marge en bas pour séparer le titre des contrôles */
+    margin-bottom: 2rem;
+}
+
+/* =========================================
+   CONTENEUR DES PARAMÈTRES ET OBJECTIFS
+   Description : Gère la disposition flexbox des entrées
+   ========================================= */
+
+/* Conteneur flex pour les groupes de contrôles (inputs et checkboxes) */
+.controls {
+    /* Utilise Flexbox pour aligner les éléments côte à côte */
+    display: flex;
+    
+    /* Permet aux éléments de passer à la ligne si l'écran est trop petit (wrap) */
+    flex-wrap: wrap;
+    
+    /* Espace de 2rem entre les éléments flex */
+    gap: 2rem;
+    
+    /* Marge en bas pour séparer les contrôles du tableau */
+    margin-bottom: 2rem;
+    
+    /* Répartit l'espace disponible autour des éléments */
+    justify-content: space-around;
+}
+
+/* Styles communs pour les groupes d'entrées (.input-group) et d'objectifs (.objectives-group) */
+.input-group, .objectives-group {
+    /* Chaque groupe prend une part égale de l'espace disponible (flex: 1) */
+    flex: 1;
+    
+    /* Définit une largeur minimale de 250px avant de passer à la ligne */
+    min-width: 250px;
+    
+    /* Fond blanc pour détacher les groupes du fond gris clair */
+    background-color: white;
+    
+    /* Padding interne de 1rem */
+    padding: 1rem;
+    
+    /* Coins arrondis de 4px */
+    border-radius: 4px;
+    
+    /* Ombre légère pour donner du relief */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Titres de niveau 3 (h3) dans les groupes */
+.input-group h3, .objectives-group h3 {
+    /* Supprime la marge par défaut en haut */
+    margin-top: 0;
+    
+    /* Ajoute une marge en bas de 1rem */
+    margin-bottom: 1rem;
+    
+    /* Couleur gris moyen (#555) */
+    color: #555;
+    
+    /* Taille de police légèrement plus grande (1.1rem) */
+    font-size: 1.1rem;
+    
+    /* Ligne de séparation fine en bas du titre */
+    border-bottom: 2px solid #eee;
+    
+    /* Espace entre le texte et la ligne de séparation */
+    padding-bottom: 0.5rem;
+}
+
+/* =========================================
+   CHAMPS DE SAISIE (INPUTS)
+   Description : Styles pour les labels et les champs numériques
+   ========================================= */
+
+/* Labels à l'intérieur du groupe d'inputs */
+.input-group label {
+    /* Utilise flex pour aligner le texte et l'input sur la même ligne */
+    display: flex;
+    
+    /* Espace le texte à gauche et l'input à droite */
+    justify-content: space-between;
+    
+    /* Aligne verticalement au centre */
+    align-items: center;
+    
+    /* Marge en bas entre chaque label */
+    margin-bottom: 1rem;
+    
+    /* Taille de police légèrement réduite */
+    font-size: 0.95rem;
+}
+
+/* Champs de saisie numériques (input type="number") */
+.input-group input[type="number"] {
+    /* Largeur fixe de 80px */
+    width: 60px;
+    
+    /* Pas de padding interne pour aérer le texte */
+    padding: 0.3rem;
+    
+    /* Bordure grise standard */
+    border: 1px solid #ddd;
+    
+    /* Coins arrondis */
+    border-radius: 4px;
+    
+    /* Marge à gauche pour séparer du texte du label */
+    margin-left: 1rem;
+}
+
+/* =========================================
+   CHECKBOXES (CASE À COCHER)
+   Description : Styles pour la liste des objectifs
+   ========================================= */
+
+/* Conteneur vertical pour les checkboxes */
+.checkboxes {
+    /* Flex en colonne pour empiler les options */
+    display: flex;
+    flex-direction: column;
+    
+    /* Espace de 0.8rem entre chaque option */
+    gap: 0.8rem;
+}
+
+/* Label contenant la checkbox et le texte */
+.checkbox-label {
+    /* Flex pour aligner la case et le texte */
+    display: flex;
+    align-items: center;
+    
+    /* Espace entre la case et le texte */
+    gap: 0.5rem;
+    
+    /* Curseur 'pointer' (main) pour indiquer que c'est cliquable */
+    cursor: pointer;
+    
+    /* Taille de police */
+    font-size: 0.95rem;
+}
+
+/* Style spécifique de la case à cocher elle-même */
+.checkbox-label input[type="checkbox"] {
+    /* Agrandit légèrement la case (16x16px) */
+    width: 16px;
+    height: 16px;
+    
+    /* Change la couleur de coche par défaut (bleu standard) */
+    accent-color: #007bff;
+}
+
+/* =========================================
+   TABLEAU DE RÉSULTATS
+   Description : Styles pour le tableau et son conteneur
+   ========================================= */
+
+/* Conteneur du tableau (gère le défilement horizontal) */
+.table-container {
+    /* Active le défilement horizontal si le tableau est trop large */
+    overflow-x: auto;
+    
+    /* Fond blanc */
+    background-color: white;
+    
+    /* Coins arrondis */
+    border-radius: 4px;
+    
+    /* Ombre légère */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    
+    /* Padding interne */
+    padding: 1rem;
+}
+
+/* Élément tableau (table) */
+table {
+    /* Prend toute la largeur disponible */
+    width: 100%;
+    
+    /* Fusionne les bordures des cellules pour éviter les doublons */
+    border-collapse: collapse;
+    
+    /* Marge en haut */
+    margin-top: 1rem;
+    
+    /* Force le fond en blanc pour écraser les styles globaux éventuels */
+    background-color: white; 
+}
+
+/* Cellules d'en-tête (th) et de données (td) */
+th, td {
+    /* Espace interne généreux (1rem) */
+    padding: 1rem;
+    
+    /* Centre le texte dans les cellules */
+    text-align: center;
+    
+    /* Ligne de séparation fine en bas de chaque cellule */
+    border-bottom: 1px solid #eee;
+    
+    /* Force la couleur du texte en gris foncé (#333) */
+    color: #333; 
+}
+
+/* Cellules d'en-tête (th) uniquement */
+th {
+    /* Fond gris clair pour distinguer l'en-tête */
+    background-color: #f1f1f1;
+    
+    /* Texte en gras */
+    font-weight: 600;
+    
+    /* Couleur du texte */
+    color: #333;
+}
+
+/* Supprime la bordure en bas de la dernière ligne du tableau (esthétique) */
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Cible les lignes paires (2, 4, 6...) pour créer un effet zébré */
+tr:nth-child(even) {
+    /* Fond très légèrement gris */
+    background-color: #fcfcfc;
+}
+
+/* Force le fond blanc sur toutes les lignes (impaires par défaut) */
+/* Cela assure la lisibilité même si un thème sombre global est actif */
+tr {
+    background-color: white; 
+}
+
+/* Effet au survol de la souris sur une ligne */
+tr:hover {
+    /* Change la couleur de fond en gris clair au passage de la souris */
+    background-color: #f5f5f5;
+}

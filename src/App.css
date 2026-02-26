@@ -1,0 +1,31 @@
+/* =========================================
+   STYLES DU COMPOSANT RACINE (APP)
+   Description : Styles qui s'appliquent à l'élément racine de l'application
+   ========================================= */
+
+/* Cible l'élément avec l'identifiant 'root' */
+/* C'est le conteneur principal `div id="root"` dans index.html */
+#root {
+  /* Définit une largeur maximale de 1280 pixels */
+  /* Empêche le contenu de devenir trop large sur les grands moniteurs */
+  max-width: 1280px;
+
+  /* Centre le bloc horizontalement dans la page */
+  /* '0' pour les marges verticales, 'auto' pour les horizontales */
+  margin: 0 auto;
+
+  /* Ajoute un espace interne de 2rem (env. 32px) autour du contenu */
+  /* Cela évite que le texte colle aux bords de l'écran */
+  padding: 2rem;
+
+  /* Centre tout le texte à l'intérieur de ce conteneur par défaut */
+  /* Utile pour les titres et les intros */
+  text-align: center;
+}
+
+/* Note pour le développeur : */
+/* Les anciens styles (logo, card, read-the-docs...) ont été supprimés */
+/* pour ne garder que la structure de base nécessaire à notre Calculateur */
+
+
+

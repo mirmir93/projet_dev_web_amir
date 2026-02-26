@@ -1,0 +1,132 @@
+/* =========================================
+   STYLES GLOBAUX DE L'APPLICATION (INDEX)
+   Description : Réinitialisation et variables globales pour tout le site
+   ========================================= */
+
+/* Sélecteur :root => Cible la racine du document (html) */
+/* C'est ici qu'on définit les variables CSS globales et les comportements par défaut */
+:root {
+  /* Définit la famille de polices par défaut */
+  /* Essaie d'utiliser la police système de l'OS (San Francisco sur Mac, Segoe UI sur Windows, etc.) */
+  /* Si non disponible, utilise Arial ou sans-serif */
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  
+  /* Hauteur de ligne standard (1.5 fois la taille de police) pour une bonne lisibilité */
+  line-height: 1.5;
+  
+  /* Poids de police normal (400) */
+  font-weight: 400;
+
+  /* Définit le schéma de couleurs supporté (clair et sombre) */
+  /* Indique au navigateur que le site gère les deux modes */
+  color-scheme: light dark;
+  
+  /* Couleur de texte par défaut : blanc cassé (pour le mode sombre par défaut) */
+  color: rgba(255, 255, 255, 0.87);
+  
+  /* Couleur de fond par défaut : gris très foncé (mode sombre) */
+  background-color: #242424;
+
+  /* Propriétés pour améliorer le rendu du texte (anticrénelage) */
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased; /* Pour Chrome/Safari */
+  -moz-osx-font-smoothing: grayscale;  /* Pour Firefox sur Mac */
+}
+
+/* Styles pour les liens (a) */
+a {
+  font-weight: 500;
+  
+  /* Couleur bleue par défaut pour les liens (#646cff) */
+  color: #646cff;
+  
+  /* Supprime le soulignement par défaut */
+  text-decoration: inherit;
+}
+
+/* Effet au survol des liens */
+a:hover {
+  /* Change la couleur au survol (#535bf2) */
+  color: #535bf2;
+}
+
+/* Styles pour le corps de la page (body) */
+body {
+  /* Supprime les marges par défaut du navigateur */
+  margin: 0;
+  
+  /* Utilise Flexbox pour centrer le contenu si besoin */
+  display: flex;
+  
+  /* Place les éléments (surtout #root) au centre si la page est vide */
+  /* place-items: center; */
+  
+  /* Largeur minimale : prend toute la largeur de l'écran */
+  min-width: 320px;
+  
+  /* Hauteur minimale : prend toute la hauteur de l'écran */
+  min-height: 100vh;
+}
+
+/* Titre principal (h1) */
+h1 {
+  /* Taille de police : 3.2rem (environ 51px) */
+  font-size: 3.2em;
+  
+  /* Hauteur de ligne réduite pour les gros titres */
+  line-height: 1.1;
+}
+
+/* Boutons (button) */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  
+  /* Transition fluide pour le changement de couleur de bordure */
+  transition: border-color 0.25s;
+}
+
+/* Effet au survol des boutons */
+button:hover {
+  border-color: #646cff;
+}
+
+/* Effet au clic (focus) */
+button:focus,
+button:focus-visible {
+  /* Ajoute un contour bleu autour du bouton pour l'accessibilité */
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* =========================================
+   MODE CLAIR (LIGHT MODE)
+   Description : Surcharge les couleurs pour le thème clair
+   ========================================= */
+
+/* Cible les utilisateurs qui préfèrent le thème clair dans leur OS */
+@media (prefers-color-scheme: light) {
+  :root {
+    /* Change la couleur du texte en noir (#213547) */
+    color: #213547;
+    
+    /* Change le fond en blanc (#ffffff) */
+    background-color: #ffffff;
+  }
+  
+  /* Change le style des liens pour le mode clair */
+  a:hover {
+    color: #747bff;
+  }
+  
+  /* Change le fond des boutons pour le mode clair (gris très clair) */
+  button {
+    background-color: #f9f9f9;
+  }
+}
